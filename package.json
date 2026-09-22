@@ -1,0 +1,19 @@
+{
+  "name": "@superinstance/substrate-canary-pin",
+  "version": "0.1.0",
+  "description": "FNV-1a 64-bit pinned to the fleet canary 0x024a555471370b18d. Cross-language stable.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "fnv1a",
+    "canary",
+    "substrate",
+    "hash",
+    "fleet"
+  ],
+  "author": "SuperInstance",
+  "license": "MIT",
+  "dependencies": {
+    "@superinstance/observation-primitive": "file:../observation-primitive"
+  }
+}
